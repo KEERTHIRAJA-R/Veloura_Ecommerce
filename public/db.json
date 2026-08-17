@@ -1,0 +1,575 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Demo Customer",
+      "email": "customer@veloura.test",
+      "password": "password123",
+      "phone": "9876543210",
+      "role": "customer"
+    },
+    {
+      "id": "u2",
+      "name": "Veloura Admin",
+      "email": "admin@veloura.test",
+      "password": "admin12345",
+      "phone": "9000000000",
+      "role": "admin"
+    }
+  ],
+  "categories": [
+    {
+      "id": "g1",
+      "name": "Women",
+      "type": "gender"
+    },
+    {
+      "id": "g2",
+      "name": "Men",
+      "type": "gender"
+    },
+    {
+      "id": "g3",
+      "name": "Kids",
+      "type": "gender"
+    },
+    {
+      "id": "c1",
+      "name": "Dresses",
+      "type": "category"
+    },
+    {
+      "id": "c2",
+      "name": "Sets",
+      "type": "category"
+    },
+    {
+      "id": "c3",
+      "name": "Blazers",
+      "type": "category"
+    },
+    {
+      "id": "c4",
+      "name": "Trousers",
+      "type": "category"
+    },
+    {
+      "id": "c5",
+      "name": "Shirts",
+      "type": "category"
+    },
+    {
+      "id": "c6",
+      "name": "Jackets",
+      "type": "category"
+    },
+    {
+      "id": "c7",
+      "name": "Knitwear",
+      "type": "category"
+    },
+    {
+      "id": "c8",
+      "name": "Girls",
+      "type": "category"
+    },
+    {
+      "id": "c9",
+      "name": "Boys",
+      "type": "category"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Sienna Satin Dress",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=1&product=1",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 8,
+      "description": "Sienna Satin Dress \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "2",
+      "name": "Ivory Linen Co-ord",
+      "gender": "Women",
+      "category": "Sets",
+      "price": 2899,
+      "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=2&product=2",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "description": "Ivory Linen Co-ord \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "3",
+      "name": "Rose Pleated Midi",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2199,
+      "image": "https://images.unsplash.com/photo-1539109136881-3f45e5f0d1a3?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=3&product=3",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 6,
+      "description": "Rose Pleated Midi \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "4",
+      "name": "Berry Wrap Dress",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2299,
+      "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=4&product=4",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 10,
+      "description": "Berry Wrap Dress \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "5",
+      "name": "Champagne Cowl Dress",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2799,
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=5&product=5",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 4,
+      "description": "Champagne Cowl Dress \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "6",
+      "name": "Mocha Lounge Co-ord",
+      "gender": "Women",
+      "category": "Sets",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=6&product=6",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 8,
+      "description": "Mocha Lounge Co-ord \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "7",
+      "name": "Petal Organza Dress",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2599,
+      "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=7&product=7",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 6,
+      "description": "Petal Organza Dress \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "8",
+      "name": "Black Bias Midi Dress",
+      "gender": "Women",
+      "category": "Dresses",
+      "price": 2399,
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=8&product=8",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 9,
+      "description": "Black Bias Midi Dress \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "9",
+      "name": "Sage Linen Set",
+      "gender": "Women",
+      "category": "Sets",
+      "price": 2999,
+      "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=9&product=9",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "description": "Sage Linen Set \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "10",
+      "name": "Pearl Knit Cardigan",
+      "gender": "Women",
+      "category": "Knitwear",
+      "price": 1999,
+      "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=10&product=10",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 6,
+      "description": "Pearl Knit Cardigan \u2014 a thoughtfully designed Veloura women piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "11",
+      "name": "Noir Tailored Blazer",
+      "gender": "Men",
+      "category": "Blazers",
+      "price": 3299,
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=11&product=11",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 3,
+      "description": "Noir Tailored Blazer \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "12",
+      "name": "Cocoa Wide-Leg Trousers",
+      "gender": "Men",
+      "category": "Trousers",
+      "price": 1799,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=12&product=12",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 12,
+      "description": "Cocoa Wide-Leg Trousers \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "13",
+      "name": "Midnight Oxford Shirt",
+      "gender": "Men",
+      "category": "Shirts",
+      "price": 1899,
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=13&product=13",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 9,
+      "description": "Midnight Oxford Shirt \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "14",
+      "name": "Charcoal Formal Blazer",
+      "gender": "Men",
+      "category": "Blazers",
+      "price": 3499,
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=14&product=14",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 5,
+      "description": "Charcoal Formal Blazer \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "15",
+      "name": "Stone Pleat Trousers",
+      "gender": "Men",
+      "category": "Trousers",
+      "price": 1699,
+      "image": "https://images.unsplash.com/photo-1496217590455-aa63a8350eea?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=15&product=15",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 14,
+      "description": "Stone Pleat Trousers \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "16",
+      "name": "Espresso Longline Jacket",
+      "gender": "Men",
+      "category": "Jackets",
+      "price": 3199,
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=16&product=16",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 4,
+      "description": "Espresso Longline Jacket \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "17",
+      "name": "Olive Utility Shirt",
+      "gender": "Men",
+      "category": "Shirts",
+      "price": 1599,
+      "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=17&product=17",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 11,
+      "description": "Olive Utility Shirt \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "18",
+      "name": "Walnut Tailored Pants",
+      "gender": "Men",
+      "category": "Trousers",
+      "price": 1999,
+      "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=18&product=18",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 10,
+      "description": "Walnut Tailored Pants \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "19",
+      "name": "Cloud Knit Polo",
+      "gender": "Men",
+      "category": "Knitwear",
+      "price": 1799,
+      "image": "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=19&product=19",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 7,
+      "description": "Cloud Knit Polo \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "20",
+      "name": "Sandstone Overshirt",
+      "gender": "Men",
+      "category": "Jackets",
+      "price": 2299,
+      "image": "https://images.unsplash.com/photo-1538805060514-33cc9c0f8a86?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=20&product=20",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "stock": 6,
+      "description": "Sandstone Overshirt \u2014 a thoughtfully designed Veloura men piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "21",
+      "name": "Mini Rose Party Dress",
+      "gender": "Kids",
+      "category": "Girls",
+      "price": 1499,
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=21&product=21",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 8,
+      "description": "Mini Rose Party Dress \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "22",
+      "name": "Little Linen Co-ord",
+      "gender": "Kids",
+      "category": "Sets",
+      "price": 1599,
+      "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=22&product=22",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 7,
+      "description": "Little Linen Co-ord \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "23",
+      "name": "Sky Blue Party Shirt",
+      "gender": "Kids",
+      "category": "Boys",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=23&product=23",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 9,
+      "description": "Sky Blue Party Shirt \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "24",
+      "name": "Tiny Explorer Jacket",
+      "gender": "Kids",
+      "category": "Jackets",
+      "price": 1799,
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=24&product=24",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 5,
+      "description": "Tiny Explorer Jacket \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "25",
+      "name": "Rainbow Knit Cardigan",
+      "gender": "Kids",
+      "category": "Knitwear",
+      "price": 1399,
+      "image": "https://images.unsplash.com/photo-1506629905607-d9c297d8b4e6?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=25&product=25",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 6,
+      "description": "Rainbow Knit Cardigan \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "26",
+      "name": "Classic Junior Trousers",
+      "gender": "Kids",
+      "category": "Trousers",
+      "price": 1199,
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=26&product=26",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 10,
+      "description": "Classic Junior Trousers \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "27",
+      "name": "Daisy Summer Dress",
+      "gender": "Kids",
+      "category": "Girls",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=27&product=27",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 8,
+      "description": "Daisy Summer Dress \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "28",
+      "name": "Little Gentleman Blazer",
+      "gender": "Kids",
+      "category": "Boys",
+      "price": 1899,
+      "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=28&product=28",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 4,
+      "description": "Little Gentleman Blazer \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "29",
+      "name": "Cloud Cotton Set",
+      "gender": "Kids",
+      "category": "Sets",
+      "price": 1099,
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=29&product=29",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 12,
+      "description": "Cloud Cotton Set \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    },
+    {
+      "id": "30",
+      "name": "Weekend Denim Jacket",
+      "gender": "Kids",
+      "category": "Jackets",
+      "price": 1599,
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85&ixlib=rb-4.1.0&v=30&product=30",
+      "sizes": [
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "stock": 7,
+      "description": "Weekend Denim Jacket \u2014 a thoughtfully designed Veloura kids piece balancing comfort, clean lines and contemporary style."
+    }
+  ],
+  "orders": []
+}

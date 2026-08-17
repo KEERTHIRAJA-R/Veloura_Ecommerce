@@ -1,0 +1,1 @@
+const API="http://localhost:3000";\nexport async function getProducts(){const r=await fetch(`${API}/products`);if(!r.ok)throw new Error("API unavailable");return r.json()}\nexport async function getOrders(){const r=await fetch(`${API}/orders`);if(!r.ok)throw new Error("API unavailable");return r.json()}\n
